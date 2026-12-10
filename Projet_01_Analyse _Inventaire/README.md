@@ -44,8 +44,24 @@ L'analyse concerne un périmètre limité de l'inventaire et non l'ensemble des 
 
 Création d'un tableau de bord Excel interactif permettant de consulter les principaux indicateurs d'inventaire et de filtrer les résultats par zone et fournisseur.
 
+
 ## 7. Confidentialité
 
 Le projet s'inspire d'un cas réel de gestion d'inventaire.
 
 Les données de l'entreprise ne sont pas destinées à être publiées sans autorisation. Une version de démonstration doit être utilisée pour les fichiers et captures publics.
+
+
+## 8. Illustrations du projet
+
+### Étape 1 : Export brut des données
+
+![Étape 1 : Export brut des données](01_Export_Brut.png)
+
+### Étape 2 : Nettoyage et transformation avec Power Query
+
+![Étape 2 : Nettoyage avec Power Query](02_PowerQuery_Cleaning.png)
+
+### Étape 3 : Tableau de bord Excel final
+
+![Étape 3 : Tableau de bord Excel final](03_Dashboard.png)
