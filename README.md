@@ -27,4 +27,4 @@ Compétences :
 - Transformation de données
 - Préparation analytique
 
-Statut : En cours
+Statut : Terminé
