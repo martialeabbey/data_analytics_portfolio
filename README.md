@@ -1,4 +1,4 @@
-# data-analytics-portofolio
+# data-analytics-portfolio
 portofolio de projet en analyse de données avec Excel, Power Query, Power Pivot, SQL et Power BI 
 Bienvenue dans mon portfolio de projets en analyse de données.
 
