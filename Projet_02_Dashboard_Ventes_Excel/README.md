@@ -56,3 +56,4 @@ Matiale Adjovi Abbey
 En transition vers les métiers de l'analyse de données.
 
 *Compétences :* Excel | Power Query | Power BI (en apprentissage) | SQL
+
