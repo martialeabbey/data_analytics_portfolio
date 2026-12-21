@@ -30,3 +30,28 @@ Compétences :
 - Préparation analytique
 
 Statut : Terminé
+
+
+### Projet 02 - Dashboard des ventes avec Excel
+
+*Objectif :*
+Analyser les performances commerciales d'une entreprise de distribution sur la période 2020-2025.
+
+*Outils :*
+- Excel avancé
+- Power Query
+- Tableaux croisés dynamiques
+- Graphiques dynamiques
+- Segments interactifs
+
+*Analyses réalisées :*
+- Chiffre d'affaires et panier moyen
+- Évolution mensuelle des ventes
+- Comparaison annuelle
+- Top 5 des produits
+- Ventes par département et par ville
+
+*Consulter le projet :*
+Projet_02_Dashboard_Ventes_Excel/README.md
+
+*Statut :* Terminé
