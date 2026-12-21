@@ -29,6 +29,7 @@ Compétences :
 - Transformation de données
 - Préparation analytique
 
+Consulter le projet : https://github.com/martialeabbey/data_analytics_portfolio/tree/main/Projet_01_Nettoyage_Export_ERP_Power_Query
 Statut : Terminé
 
 
