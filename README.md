@@ -6,6 +6,8 @@ Bienvenue dans mon portfolio de projets en analyse de données.
 
 - Excel avancé
 - Power Query
+- Power Pivot
+- DAX
 - SQL
 - Power BI (en apprentissage)
 - Analyse de données
