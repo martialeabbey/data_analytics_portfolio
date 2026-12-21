@@ -51,7 +51,6 @@ Analyser les performances commerciales d'une entreprise de distribution sur la p
 - Top 5 des produits
 - Ventes par département et par ville
 
-*Consulter le projet :*
-Projet_02_Dashboard_Ventes_Excel/README.md
+*Consulter le projet :* Projet_02_Dashboard_Ventes_Excel/README.md
 
 *Statut :* Terminé
