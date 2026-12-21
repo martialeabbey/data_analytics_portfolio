@@ -57,3 +57,18 @@ En transition vers les métiers de l'analyse de données.
 
 *Compétences :* Excel | Power Query | Power BI (en apprentissage) | SQL
 
+## 📸 Captures du tableau de bord
+
+### Vue générale
+<img width="1025" height="724" alt="Dashoard_Tout" src="https://github.com/user-attachments/assets/905b3f12-a310-45dc-a42c-ff26c9b07495" />
+
+### Analyse des ventes en 2025
+<img width="1021" height="725" alt="Dashoard_2025" src="https://github.com/user-attachments/assets/4b74a1a2-ab2a-40ad-a07d-9faf6194b20b" />
+
+
+### Analyse des ventes en 2021
+<img width="1020" height="720" alt="Dashoard_2021" src="https://github.com/user-attachments/assets/e5701e32-de11-47be-af04-5bab08757631" />
+
+
+### Analyse avec filtre par ville
+<img width="1023" height="724" alt="Dashoard_Ville" src="https://github.com/user-attachments/assets/851397cd-153b-41df-90f9-c80d08af4e21" />
